@@ -16,7 +16,7 @@ Consider a request that times out after it leaves the application. Here is how t
 2. **The service** handles the request within that scope and returns a receipt identifying the operation and its outcome.
 3. **The caller** keeps an ambiguous outcome open for reconciliation. A timeout alone cannot justify repeating an action.
 
-<img src="assets/map.svg" alt="Versioned API · Proposed contract · Consumer · Sends a request · Provider · Owns its data · Evidence · Records outcome · Recovery · Reverts revision" width="100%" />
+<img src="assets/map.svg" alt="Company can request policy decisions, cited text, model or tool responses and model history from four independent proposed services." width="100%" />
 
 Each service would own its data. A consumer would use a versioned interface instead of writing to another product’s database.
 
@@ -51,4 +51,4 @@ Propose a compatibility test with an expected result and a rollback path.
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/platform/README.md)
 
-Canonical documentation source: [f4119af12fe0](https://github.com/EA-Agentic/company/tree/f4119af12fe024ec48886a6790f63cad65635052/docs/plan/ecosystem/readmes/platform).
+Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/platform).
