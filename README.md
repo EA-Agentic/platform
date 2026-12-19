@@ -37,7 +37,7 @@ A second client must be able to use it independently. Reviewers should be able t
 
 ## Roadmap
 
-<img src="assets/plan.svg" alt="ECO-00 — Define product ownership, ECO-01 — Check standalone operation, ECO-02 — Test first service contracts, ECO-03 — Verify context portability, ECO-04 — Verify model provenance, ECO-05 — Test upgrades and rollback" width="100%" />
+<img src="assets/plan.svg" alt="ECO-00 — Assign ownership — Name the writer for each record. ECO-01 — Test the local path — Run Company on its own. ECO-02 — Verify shared interfaces — Compare receipts from two clients. ECO-03 — Move context safely — Recheck access after import. ECO-04 — Reproduce a release — Match the model to its evaluation. ECO-05 — Upgrade one service — Restore a compatible version." width="100%" />
 
 [Full plan and acceptance criteria](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/SEPARATION_ROADMAP.md) · Stages depend on verification. Release dates are open.
 
@@ -51,4 +51,4 @@ Propose a compatibility test with an expected result and a rollback path.
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/platform/README.md)
 
-Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/platform).
+Canonical documentation source: [45978ce95293](https://github.com/EA-Agentic/company/tree/45978ce952933130f5965ee01f01c8b5adddf3ba/docs/plan/ecosystem/readmes/platform).
